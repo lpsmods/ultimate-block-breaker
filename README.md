@@ -10,16 +10,8 @@ Block breaker!
 
 | Key       | Value                    |
 | --------- |--------------------------|
-| namespace | `breaker`                |
+| namespace | `lpsm_ubb`               |
 | slug      | `ultimate-block-breaker` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
 
 ## LINKS
 

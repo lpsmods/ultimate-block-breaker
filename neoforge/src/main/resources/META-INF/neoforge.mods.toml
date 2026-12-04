@@ -2,6 +2,7 @@ modLoader = "javafml"
 loaderVersion = "${neoforge_loader_version_range}"
 license = "${license}"
 issueTrackerURL="https://github.com/lpsmods/ultimate-block-breaker/issues"
+
 [[mods]]
 modId = "${mod_id}"
 version = "${version}"
@@ -12,15 +13,24 @@ logoFile="assets/${mod_id}/banner.png"
 credits="${credits}"
 authors = "${mod_author}"
 description = '''${description}'''
+
 [[dependencies.${mod_id}]]
 modId = "neoforge"
 type="required"
 versionRange = "[${neoforge_version},)"
 ordering = "NONE"
 side = "BOTH"
+
 [[dependencies.${mod_id}]]
 modId = "minecraft"
 type="required"
 versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "framework"
+type="required"
+versionRange = "[${framework_version},)"
 ordering = "NONE"
 side = "BOTH"

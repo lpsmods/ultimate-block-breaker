@@ -1,5 +1,7 @@
 package dev.lpsmods.breaker.core;
 
+import com.mrcrayfish.framework.api.registry.RegistryContainer;
+import com.mrcrayfish.framework.api.registry.RegistryEntry;
 import dev.lpsmods.breaker.Constants;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -8,26 +10,22 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 
+@RegistryContainer
 public class ModCreativeModeTabs {
-    public static final CreativeModeTab MAIN;
-
-    private static CreativeModeTab registerTab(String name, CreativeModeTab tab) {
-        return Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, name), tab);
-    }
-
-    public static void init() {}
+    public static final RegistryEntry<CreativeModeTab> MAIN;
 
     static {
-        MAIN = registerTab("breaker", CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0).title(Component.translatable("itemGroup."+Constants.MOD_ID)).icon(() -> {
-            return new ItemStack(ModItems.DIAMOND_BREAKER_BLOCK);
-        }).displayItems((CreativeModeTab.ItemDisplayParameters params, CreativeModeTab.Output out) -> {
-            out.accept(ModItems.ULTIMATE_BLOCK_BREAKER);
-            out.accept(ModItems.WOOD_BREAKER_BLOCK);
-            out.accept(ModItems.STONE_BREAKER_BLOCK);
-            out.accept(ModItems.IRON_BREAKER_BLOCK);
-            out.accept(ModItems.GOLD_BREAKER_BLOCK);
-            out.accept(ModItems.DIAMOND_BREAKER_BLOCK);
-            out.accept(ModItems.NETHERITE_BREAKER_BLOCK);
-        }).build());
+        MAIN = RegistryEntry.creativeModeTab(ModUtils.id("main"), builder ->  {
+            builder.title(Component.translatable("itemGroup."+Constants.MOD_ID));
+            builder.icon(() -> new ItemStack(ModBlocks.DIAMOND_BREAKER_BLOCK.get()));
+            builder.displayItems((CreativeModeTab.ItemDisplayParameters params, CreativeModeTab.Output out) -> {
+                out.accept(ModBlocks.WOOD_BREAKER_BLOCK.get());
+                out.accept(ModBlocks.STONE_BREAKER_BLOCK.get());
+                out.accept(ModBlocks.IRON_BREAKER_BLOCK.get());
+                out.accept(ModBlocks.GOLD_BREAKER_BLOCK.get());
+                out.accept(ModBlocks.DIAMOND_BREAKER_BLOCK.get());
+                out.accept(ModBlocks.NETHERITE_BREAKER_BLOCK.get());
+            });
+        });
     }
 }

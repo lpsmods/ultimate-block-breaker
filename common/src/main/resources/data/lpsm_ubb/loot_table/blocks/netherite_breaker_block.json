@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lpsm_ubb:netherite_breaker_block"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "lpsm_ubb:blocks/netherite_breaker_block"
+}
