@@ -1,20 +1,20 @@
 ﻿pack.name=Ultimate Block Breaker Add-On
 pack.description=§av1.4.0§r - Block breaker! §8Developer: §6Legopitstop
 
-tile.breaker:wooden_block_breaker.name=Wooden Block §7(#breaker)
-tile.breaker:stone_block_breaker.name=Stone Block §7(#breaker)
-tile.breaker:iron_block_breaker.name=Iron Block §7(#breaker)
-tile.breaker:gold_block_breaker.name=Golden Block §7(#breaker)
-tile.breaker:diamond_block_breaker.name=Diamond Block §7(#breaker)
-tile.breaker:netherite_block_breaker.name=Netherite Block §7(#breaker)
+button.lpsm_ubb:open_guide=Open Guide
 
-item.breaker:stone_breaker_upgrade=Stone Breaker Upgrade §7(#breaker)
-item.breaker:stone_breaker_upgrade.desc=§7wood -> stone
-item.breaker:iron_breaker_upgrade=Iron Breaker Upgrade §7(#breaker)
-item.breaker:iron_breaker_upgrade.desc=§7stone -> iron
-item.breaker:gold_breaker_upgrade=Gold Breaker Upgrade §7(#breaker)
-item.breaker:gold_breaker_upgrade.desc=§7iron -> gold
-item.breaker:diamond_breaker_upgrade=Diamond Breaker Upgrade §7(#breaker)
-item.breaker:diamond_breaker_upgrade.desc=§7gold -> diamond
-item.breaker:netherite_breaker_upgrade=Netherite Breaker Upgrade §7(#breaker)
-item.breaker:netherite_breaker_upgrade.desc=§7diamond -> netherite
+tile.lpsm_ubb:block_breaker.name=Block Breaker\n§3Ultimate Block Breaker Add-On§r
+tile.lpsm_ubb:block_placer.name=Block Placer\n§3Ultimate Block Breaker Add-On§r
+
+guide.lpsm_ubb:title=Guide Book
+guide.lpsm_ubb:desc=Welcome to §3Ultimate Block Breaker§r! This Add-On adds different tiered block breakers to break any block.\n
+guide.lpsm_ubb:creator=Creator
+guide.lpsm_ubb:creator.desc=§lDiscord Server:§r\nJoin the community at §3discord.lpsmods.dev§r for Add-On help, updates, and creator discussion.
+guide.lpsm_ubb:items.guide_book=Guide Book
+guide.lpsm_ubb:items.guide_book.desc=A reference that explains new blocks, items, and mechanics added by this Add-On.\n\n§lStackable:§r No\n\n§lUsage:§r An interface to help you understand everything added by the Add-On.\n\n§lObtain:§r Crafted with a UNKNOWN and Book.
+
+guide.lpsm_ubb:blocks.block_breaker=Block Breaker
+guide.lpsm_ubb:blocks.block_breaker.desc=desc
+
+guide.lpsm_ubb:blocks.block_placer=Block Placer
+guide.lpsm_ubb:blocks.block_placer.desc=desc

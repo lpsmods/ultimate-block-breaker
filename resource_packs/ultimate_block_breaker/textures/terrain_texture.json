@@ -4,62 +4,29 @@
   "padding": 8,
   "num_mip_levels": 4,
   "texture_data": {
-    "breaker:block_breaker_bottom": {
-      "textures": ["textures/breaker/blocks/block_breaker_bottom.png"]
+    "lpsm_ubb:block_breaker_front_vertical": {
+      "textures": ["textures/blocks/dropper_front_vertical.png"]
     },
-    "breaker:netherite_block_breaker_top": {
-      "textures": ["textures/breaker/blocks/netherite_block_breaker_top.png"]
+    "lpsm_ubb:block_breaker_front": {
+      "textures": ["textures/lpsm/ubb/blocks/block_breaker_front.png"]
     },
-    "breaker:netherite_block_breaker_top_on": {
-      "textures": ["textures/breaker/blocks/netherite_block_breaker_top_on.png"]
+    "lpsm_ubb:block_breaker_side": {
+      "textures": ["textures/blocks/furnace_side.png"]
     },
-    "breaker:netherite_block_breaker_side": {
-      "textures": ["textures/breaker/blocks/netherite_block_breaker_side.png"]
+    "lpsm_ubb:block_breaker_top": {
+      "textures": ["textures/blocks/furnace_top.png"]
     },
-    "breaker:diamond_block_breaker_top": {
-      "textures": ["textures/breaker/blocks/diamond_block_breaker_top.png"]
+    "lpsm_ubb:block_placer_front_vertical": {
+      "textures": ["textures/blocks/dropper_front_vertical.png"]
     },
-    "breaker:diamond_block_breaker_top_on": {
-      "textures": ["textures/breaker/blocks/diamond_block_breaker_top_on.png"]
+    "lpsm_ubb:block_placer_front": {
+      "textures": ["textures/lpsm/ubb/blocks/block_placer_front.png"]
     },
-    "breaker:diamond_block_breaker_side": {
-      "textures": ["textures/breaker/blocks/diamond_block_breaker_side.png"]
+    "lpsm_ubb:block_placer_side": {
+      "textures": ["textures/blocks/furnace_side.png"]
     },
-    "breaker:gold_block_breaker_top": {
-      "textures": ["textures/breaker/blocks/gold_block_breaker_top.png"]
-    },
-    "breaker:gold_block_breaker_top_on": {
-      "textures": ["textures/breaker/blocks/gold_block_breaker_top_on.png"]
-    },
-    "breaker:gold_block_breaker_side": {
-      "textures": ["textures/breaker/blocks/gold_block_breaker_side.png"]
-    },
-    "breaker:iron_block_breaker_top": {
-      "textures": ["textures/breaker/blocks/iron_block_breaker_top.png"]
-    },
-    "breaker:iron_block_breaker_top_on": {
-      "textures": ["textures/breaker/blocks/iron_block_breaker_top_on.png"]
-    },
-    "breaker:iron_block_breaker_side": {
-      "textures": ["textures/breaker/blocks/iron_block_breaker_side.png"]
-    },
-    "breaker:stone_block_breaker_top": {
-      "textures": ["textures/breaker/blocks/stone_block_breaker_top.png"]
-    },
-    "breaker:stone_block_breaker_top_on": {
-      "textures": ["textures/breaker/blocks/stone_block_breaker_top_on.png"]
-    },
-    "breaker:stone_block_breaker_side": {
-      "textures": ["textures/breaker/blocks/stone_block_breaker_side.png"]
-    },
-    "breaker:wooden_block_breaker_top": {
-      "textures": ["textures/breaker/blocks/wooden_block_breaker_top.png"]
-    },
-    "breaker:wooden_block_breaker_top_on": {
-      "textures": ["textures/breaker/blocks/wooden_block_breaker_top_on.png"]
-    },
-    "breaker:wooden_block_breaker_side": {
-      "textures": ["textures/breaker/blocks/wooden_block_breaker_side.png"]
+    "lpsm_ubb:block_placer_top": {
+      "textures": ["textures/blocks/furnace_top.png"]
     }
   }
 }

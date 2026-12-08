@@ -4,8 +4,8 @@
     "description": "pack.description",
     "name": "pack.name",
     "uuid": "fab6b726-c1f9-4fff-889b-27010898272a",
-    "version": [1, 5, 0],
-    "min_engine_version": [1, 21, 10]
+    "version": [2, 0, 0],
+    "min_engine_version": [1, 26, 33]
   },
   "metadata": {
     "authors": ["Legopitstop"],
@@ -17,7 +17,14 @@
       "description": "pack.description",
       "type": "resources",
       "uuid": "caec780d-cb60-4e44-8da8-43afb793a9fa",
-      "version": [1, 5, 0]
+      "version": [2, 0, 0]
     }
+  ],
+  "dependencies": [
+    {
+      "uuid": "7fda5795-39b2-40bb-8996-e20901af09ca",
+      "version": [2, 0, 0]
+    },
+    { "uuid": "bf24499d-0163-4ccb-a485-2c091c51317b", "version": "2.0.2" }
   ]
 }

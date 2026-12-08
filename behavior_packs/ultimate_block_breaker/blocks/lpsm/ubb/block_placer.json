@@ -1,0 +1,139 @@
+{
+  "format_version": "1.26.30",
+  "minecraft:block": {
+    "description": {
+      "identifier": "lpsm_ubb:block_placer",
+      "states": {
+        "lpsm_ubb:powered": [false, true]
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": ["minecraft:facing_direction"]
+        }
+      },
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "lpsm_ubb:placer": {},
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:loot": "loot_tables/lpsm/ubb/blocks/block_placer.json",
+      "minecraft:light_dampening": 0,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.5
+      },
+      "minecraft:tick": {
+        "interval_range": [3, 3]
+      },
+      "minecraft:tags": ["minecraft:is_pickaxe_item_destructible"],
+      "minecraft:material_instances": {
+        "up": {
+          "texture": "lpsm_ubb:block_placer_top"
+        },
+        "down": {
+          "texture": "lpsm_ubb:block_placer_top"
+        },
+        "north": {
+          "texture": "lpsm_ubb:block_placer_front"
+        },
+        "south": {
+          "texture": "lpsm_ubb:block_placer_side"
+        },
+        "east": {
+          "texture": "lpsm_ubb:block_placer_side"
+        },
+        "west": {
+          "texture": "lpsm_ubb:block_placer_side"
+        }
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('minecraft:facing_direction')=='up'",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "texture": "lpsm_ubb:block_placer_top"
+            },
+            "down": {
+              "texture": "lpsm_ubb:block_placer_front_vertical"
+            },
+            "north": {
+              "texture": "lpsm_ubb:block_placer_top"
+            },
+            "south": {
+              "texture": "lpsm_ubb:block_placer_top"
+            },
+            "east": {
+              "texture": "lpsm_ubb:block_placer_top"
+            },
+            "west": {
+              "texture": "lpsm_ubb:block_placer_top"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:facing_direction')=='down'",
+        "components": {
+          "minecraft:material_instances": {
+            "up": {
+              "texture": "lpsm_ubb:block_placer_front_vertical"
+            },
+            "down": {
+              "texture": "lpsm_ubb:block_placer_top"
+            },
+            "north": {
+              "texture": "lpsm_ubb:block_placer_top"
+            },
+            "south": {
+              "texture": "lpsm_ubb:block_placer_top"
+            },
+            "east": {
+              "texture": "lpsm_ubb:block_placer_top"
+            },
+            "west": {
+              "texture": "lpsm_ubb:block_placer_top"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:facing_direction')=='north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, 180, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:facing_direction')=='south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, 0, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:facing_direction')=='east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, 90, 0]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:facing_direction')=='west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [0, -90, 0]
+          }
+        }
+      }
+    ]
+  }
+}
